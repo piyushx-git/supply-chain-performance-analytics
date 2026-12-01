@@ -150,7 +150,7 @@ Visualises customer distribution across RFM segments and the revenue contributio
 
 ### 9.4 Product Replenishment Analysis
 
-Highlights the products with the highest estimated replenishment burden based on average order quantity and shipping time.
+Highlights products with the highest estimated replenishment burden based on average order quantity and shipping time.
 
 ![Product Replenishment Burden](screenshots/04-product-replenishment-burden.webp)
 
@@ -213,16 +213,7 @@ streamlit run app.py
 jupyter notebook analysis.ipynb
 ```
 
-## 11. Project Limitations
-
-- The dataset does not contain actual inventory stock levels. Therefore, the replenishment-burden metric is an estimate, not an actual stockout or reorder prediction.
-- Market is used for market-level performance analysis because a dedicated supplier entity is not available.
-- RFM frequency is calculated using distinct purchase dates, rather than unique order IDs.
-- The recency calculation uses the maximum order date in the dataset as its reference date.
-- Delivery-risk percentages use the dataset's `Late_delivery_risk` field and should not automatically be interpreted as verified actual late deliveries.
-- The project analyses historical data and does not provide real-time supply chain monitoring.
-
-## 12. Future Enhancements
+## 11. Future Enhancements
 
 - Add more operational performance indicators.
 - Improve dashboard filtering and visual presentation.
