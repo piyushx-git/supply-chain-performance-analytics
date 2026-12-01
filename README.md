@@ -57,7 +57,10 @@ Supply Chain Performance Analytics/
 │   └── Dataset files
 │
 ├── screenshots/
-│   └── Dashboard images
+│   ├── 01-dashboard-overview.webp
+│   ├── 02-regional-delivery-heatmap.webp
+│   ├── 03-customer-rfm-segmentation.webp
+│   └── 04-product-replenishment-burden.webp
 │
 ├── analysis.ipynb
 ├── app.py
@@ -125,14 +128,40 @@ The project uses several SQL concepts, including:
 
 ## 9. Interactive Dashboard
 
-The project includes a Streamlit dashboard with Plotly visualisations to explore:
+The project includes a Streamlit dashboard with Plotly visualisations to explore supply chain performance.
+
+### 9.1 Dashboard Overview
+
+Displays overall order volume, delivery-risk rate, shipping modes and shipping-mode performance.
+
+![Dashboard Overview](screenshots/01-dashboard-overview.webp)
+
+### 9.2 Regional Delivery Performance
+
+A heatmap comparing delivery-risk percentages across geographical regions and shipping modes.
+
+![Regional Delivery Heatmap](screenshots/02-regional-delivery-heatmap.webp)
+
+### 9.3 Customer RFM Segmentation
+
+Visualises customer distribution across RFM segments and the revenue contribution of each segment.
+
+![Customer RFM Segmentation](screenshots/03-customer-rfm-segmentation.webp)
+
+### 9.4 Product Replenishment Analysis
+
+Highlights the products with the highest estimated replenishment burden based on average order quantity and shipping time.
+
+![Product Replenishment Burden](screenshots/04-product-replenishment-burden.webp)
+
+**Dashboard features:**
 
 - Overall order and delivery-risk metrics
 - Shipping-mode performance
-- Regional delivery-risk patterns
-- Product replenishment burden
+- Regional delivery-risk heatmap
+- Product replenishment-burden analysis
 - Market performance
-- RFM customer segmentation
+- Customer segmentation
 - Category-filtered delivery-risk records
 
 ## 10. How to Run the Project
@@ -140,8 +169,8 @@ The project includes a Streamlit dashboard with Plotly visualisations to explore
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd "Supply Chain Performance Analytics"
+git clone https://github.com/piyushx-git/supply-chain-performance-analytics.git
+cd supply-chain-performance-analytics
 ```
 
 ### Step 2: Create a virtual environment
