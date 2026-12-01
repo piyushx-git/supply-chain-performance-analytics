@@ -1,0 +1,24 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# Dataset files
+data/*.csv
+data/*.xlsx
+
+# Temporary files
+*.log
+.DS_Store
