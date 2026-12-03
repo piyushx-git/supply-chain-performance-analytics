@@ -223,4 +223,4 @@ jupyter notebook analysis.ipynb
 
 ---
 
-**Project Focus:** Data Analytics | Supply Chain Operations | SQL | Business Intelligence
+**Project Focus:** Data Analytics | Supply Chain Operations | SQL | Business Intelligencegit add README.md
